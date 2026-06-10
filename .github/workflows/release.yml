@@ -42,12 +42,12 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout desktop
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           path: ghostloop-desktop
 
       - name: Checkout ui sibling
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: joemunene-by/ghostloop-ui
           path: ghostloop-ui
