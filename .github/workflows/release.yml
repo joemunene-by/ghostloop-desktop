@@ -88,7 +88,7 @@ jobs:
         run: npm install
 
       - name: Tauri build
-        uses: tauri-apps/tauri-action@v0
+        uses: tauri-apps/tauri-action@v1
         with:
           projectPath: ghostloop-desktop
           tagName: ${{ github.ref_name }}
